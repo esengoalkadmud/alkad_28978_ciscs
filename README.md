@@ -52,3 +52,14 @@ See [docs/research/research_log.md](docs/research/research_log.md) for the full 
 - **Normalization Proof:** [docs/design/normalization.md](docs/design/normalization.md)
 - **ERD Diagram:** [docs/design/erd.png](docs/design/erd.png)
 - **Data Dictionary:** [docs/design/data_dictionary.md](docs/design/data_dictionary.md)
+
+## Phase V – PL/SQL Development
+- **Design Answers:** [database/plsql/README.md](database/plsql/README.md)
+- **Procedures:** [database/plsql/procedures/01_process_sale.sql](database/plsql/procedures/01_process_sale.sql)
+- **Functions:** [database/plsql/functions/01_calculate_inventory_value.sql](database/plsql/functions/01_calculate_inventory_value.sql)
+- **Packages:** [database/plsql/packages/01_ciscs_pkg.sql](database/plsql/packages/01_ciscs_pkg.sql)
+- **Analytics:** [database/plsql/analytics/window_functions.sql](database/plsql/analytics/window_functions.sql)
+
+## Phase VI – Advanced Programming and Auditing
+- **Audit Table:** [database/triggers/01_audit_table.sql](database/triggers/01_audit_table.sql)
+- **Triggers:** [database/triggers/02_triggers.sql](database/triggers/02_triggers.sql)
