@@ -46,5 +46,5 @@ Create a `.env.local` file in `innovation/`:
 
 ```env
 ORACLE_USER=alkad_admin
-ORACLE_PASSWORD=<your_password>
+ORACLE_PASSWORD= -ask me first-
 ORACLE_CONNECT_STRING=localhost:1521/alkad_28978_ciscs_db
