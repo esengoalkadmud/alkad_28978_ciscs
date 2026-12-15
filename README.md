@@ -51,9 +51,9 @@
 - **Security:** The `trg_prevent_supplier_delete` trigger acts as a security measure to prevent accidental deletion of active suppliers. We also use bind variables in our code to prevent SQL injection.
 
 ## Innovation
-- **What it does:** A Power BI Dashboard connected to the Oracle PDB that shows live stock levels and low-stock alerts.
-- **Tool:** Power BI Desktop.
-- **Link:** [innovation/README.md](innovation/README.md)
+- **What it does:** CISCS Vault — a Next.js web interface connected live to the Oracle PDB, showing inventory, orders, suppliers, and the audit log.
+- **Tool:** Next.js (App Router) + TypeScript + node-oracledb.
+- **Link:** http://localhost:3000/
 
 ## Data Pipeline, Challenges and Future Work
 - **Pipeline:** [docs/pipeline/data_pipeline.png](docs/pipeline/data_pipeline.png)
